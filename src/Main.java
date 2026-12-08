@@ -13,7 +13,7 @@ public class Main {
         Factura f2 = new Factura("FAC-002", "Agroindustria Sur", 200.00);
         PoliticaDescuento frec = new DescuentoFrecuente();
         double total2 = calculadora.calcularTotal(f2, frec);
-        repositorio.guardar(f2);
+        repositorio.guardar(f2); 
         System.out.println(formateador.formatearResumen(f2, frec, total2));
 
         System.out.println("Facturas guardadas: " + repositorio.contarGuardadas());
